@@ -1,7 +1,461 @@
 {
- "at": 1792653449921,
- "version": 1,
- "tried": 0,
+ "at": 1796919739758,
+ "version": 2,
+ "tried": 280,
  "promoted": 1,
- "reports": []
+ "reports": [
+  {
+   "round": 27,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.494,
+   "ic95Low": 0.417,
+   "nTotal": 80,
+   "w": 19,
+   "d": 41,
+   "pass": false,
+   "reasons": [
+    "match global 0.49 < 0.56",
+    "IC95 bas 0.42 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 28,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.512,
+   "ic95Low": 0.455,
+   "nTotal": 80,
+   "w": 12,
+   "d": 58,
+   "pass": false,
+   "reasons": [
+    "match global 0.51 < 0.56",
+    "IC95 bas 0.46 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 29,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.525,
+   "ic95Low": 0.468,
+   "nTotal": 80,
+   "w": 13,
+   "d": 58,
+   "pass": false,
+   "reasons": [
+    "match global 0.53 < 0.56",
+    "IC95 bas 0.47 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 30,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.45,
+   "ic95Low": 0.391,
+   "nTotal": 80,
+   "w": 8,
+   "d": 56,
+   "pass": false,
+   "reasons": [
+    "perd contre v1 : 0.40 < 0.5",
+    "match global 0.45 < 0.56",
+    "IC95 bas 0.39 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 31,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.544,
+   "ic95Low": 0.491,
+   "nTotal": 80,
+   "w": 13,
+   "d": 61,
+   "pass": false,
+   "reasons": [
+    "match global 0.54 < 0.56",
+    "IC95 bas 0.49 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 32,
+   "src": "mutation",
+   "screen": 0.5,
+   "score": 0.481,
+   "ic95Low": 0.425,
+   "nTotal": 80,
+   "w": 9,
+   "d": 59,
+   "pass": false,
+   "reasons": [
+    "match global 0.48 < 0.56",
+    "IC95 bas 0.43 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 33,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.494,
+   "ic95Low": 0.457,
+   "nTotal": 80,
+   "w": 4,
+   "d": 71,
+   "pass": false,
+   "reasons": [
+    "match global 0.49 < 0.56",
+    "IC95 bas 0.46 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 34,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.469,
+   "ic95Low": 0.416,
+   "nTotal": 80,
+   "w": 7,
+   "d": 61,
+   "pass": false,
+   "reasons": [
+    "match global 0.47 < 0.56",
+    "IC95 bas 0.42 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 35,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.481,
+   "ic95Low": 0.434,
+   "nTotal": 80,
+   "w": 6,
+   "d": 65,
+   "pass": false,
+   "reasons": [
+    "match global 0.48 < 0.56",
+    "IC95 bas 0.43 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 36,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.487,
+   "ic95Low": 0.442,
+   "nTotal": 80,
+   "w": 6,
+   "d": 66,
+   "pass": false,
+   "reasons": [
+    "match global 0.49 < 0.56",
+    "IC95 bas 0.44 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 37,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.525,
+   "ic95Low": 0.46,
+   "nTotal": 80,
+   "w": 16,
+   "d": 52,
+   "pass": false,
+   "reasons": [
+    "perd contre v1 : 0.40 < 0.5",
+    "match global 0.53 < 0.56",
+    "IC95 bas 0.46 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 38,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.537,
+   "ic95Low": 0.469,
+   "nTotal": 80,
+   "w": 19,
+   "d": 48,
+   "pass": false,
+   "reasons": [
+    "match global 0.54 < 0.56",
+    "IC95 bas 0.47 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 39,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.512,
+   "ic95Low": 0.448,
+   "nTotal": 80,
+   "w": 15,
+   "d": 52,
+   "pass": false,
+   "reasons": [
+    "match global 0.51 < 0.56",
+    "IC95 bas 0.45 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 40,
+   "src": "mutation",
+   "screen": 0.5,
+   "score": 0.5,
+   "ic95Low": 0.431,
+   "nTotal": 80,
+   "w": 16,
+   "d": 48,
+   "pass": false,
+   "reasons": [
+    "match global 0.50 < 0.56",
+    "IC95 bas 0.43 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 41,
+   "src": "mutation",
+   "screen": 0.75,
+   "score": 0.487,
+   "ic95Low": 0.43,
+   "nTotal": 80,
+   "w": 10,
+   "d": 58,
+   "pass": false,
+   "reasons": [
+    "perd contre v1 : 0.40 < 0.5",
+    "match global 0.49 < 0.56",
+    "IC95 bas 0.43 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 42,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.556,
+   "ic95Low": 0.491,
+   "nTotal": 80,
+   "w": 19,
+   "d": 51,
+   "pass": false,
+   "reasons": [
+    "match global 0.56 < 0.56",
+    "IC95 bas 0.49 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 43,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.463,
+   "ic95Low": 0.406,
+   "nTotal": 80,
+   "w": 8,
+   "d": 58,
+   "pass": false,
+   "reasons": [
+    "match global 0.46 < 0.56",
+    "IC95 bas 0.41 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 44,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.456,
+   "ic95Low": 0.398,
+   "nTotal": 80,
+   "w": 8,
+   "d": 57,
+   "pass": false,
+   "reasons": [
+    "match global 0.46 < 0.56",
+    "IC95 bas 0.40 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 45,
+   "src": "mutation",
+   "screen": 0.55,
+   "score": 0.463,
+   "ic95Low": 0.417,
+   "nTotal": 80,
+   "w": 4,
+   "d": 66,
+   "pass": false,
+   "reasons": [
+    "match global 0.46 < 0.56",
+    "IC95 bas 0.42 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 46,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.544,
+   "ic95Low": 0.491,
+   "nTotal": 80,
+   "w": 13,
+   "d": 61,
+   "pass": false,
+   "reasons": [
+    "match global 0.54 < 0.56",
+    "IC95 bas 0.49 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 47,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.444,
+   "ic95Low": 0.392,
+   "nTotal": 80,
+   "w": 5,
+   "d": 61,
+   "pass": false,
+   "reasons": [
+    "match global 0.44 < 0.56",
+    "IC95 bas 0.39 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 48,
+   "src": "mutation",
+   "screen": 0.7,
+   "score": 0.512,
+   "ic95Low": 0.448,
+   "nTotal": 80,
+   "w": 15,
+   "d": 52,
+   "pass": false,
+   "reasons": [
+    "match global 0.51 < 0.56",
+    "IC95 bas 0.45 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 49,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.519,
+   "ic95Low": 0.468,
+   "nTotal": 80,
+   "w": 10,
+   "d": 63,
+   "pass": false,
+   "reasons": [
+    "match global 0.52 < 0.56",
+    "IC95 bas 0.47 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 50,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.55,
+   "ic95Low": 0.469,
+   "nTotal": 80,
+   "w": 26,
+   "d": 36,
+   "pass": false,
+   "reasons": [
+    "match global 0.55 < 0.56",
+    "IC95 bas 0.47 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 51,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.506,
+   "ic95Low": 0.453,
+   "nTotal": 80,
+   "w": 10,
+   "d": 61,
+   "pass": false,
+   "reasons": [
+    "match global 0.51 < 0.56",
+    "IC95 bas 0.45 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 52,
+   "src": "mutation",
+   "screen": 0.65,
+   "score": 0.475,
+   "ic95Low": 0.433,
+   "nTotal": 80,
+   "w": 4,
+   "d": 68,
+   "pass": false,
+   "reasons": [
+    "match global 0.47 < 0.56",
+    "IC95 bas 0.43 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 53,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.438,
+   "ic95Low": 0.377,
+   "nTotal": 80,
+   "w": 8,
+   "d": 54,
+   "pass": false,
+   "reasons": [
+    "match global 0.44 < 0.56",
+    "IC95 bas 0.38 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 54,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.475,
+   "ic95Low": 0.408,
+   "nTotal": 80,
+   "w": 13,
+   "d": 50,
+   "pass": false,
+   "reasons": [
+    "match global 0.47 < 0.56",
+    "IC95 bas 0.41 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 55,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.512,
+   "ic95Low": 0.448,
+   "nTotal": 80,
+   "w": 15,
+   "d": 52,
+   "pass": false,
+   "reasons": [
+    "match global 0.51 < 0.56",
+    "IC95 bas 0.45 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  },
+  {
+   "round": 56,
+   "src": "mutation",
+   "screen": 0.6,
+   "score": 0.469,
+   "ic95Low": 0.41,
+   "nTotal": 80,
+   "w": 9,
+   "d": 57,
+   "pass": false,
+   "reasons": [
+    "match global 0.47 < 0.56",
+    "IC95 bas 0.41 ≤ 0.5 (non significatif sur 80 parties)"
+   ]
+  }
+ ]
 }
